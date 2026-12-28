@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import StepHeader from './components/StepHeader.jsx';
 import ResultCard from './components/ResultCard.jsx';
+import HamburgerMenu from './components/HamburgerMenu.jsx';
 import {
   ADDITIONAL_RISK_FACTORS,
   AUTO_HIGH_RISK_CRITERIA,
@@ -143,7 +144,8 @@ export default function App() {
       {/* Cabeçalho compacto em gradiente teal/azul */}
       <header className="no-print sticky top-0 z-20 bg-gradient-to-r from-[#3CB3B6] via-[#2C8DB0] to-[#1B6FAF] text-white shadow-sm">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
-          <div className="flex items-center gap-3">
+          <div className="flex min-w-0 items-center gap-3">
+            <HamburgerMenu currentApp="rcv" />
             <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/25 bg-white/20 text-white backdrop-blur-xs">
               <HeartPulse className="h-5 w-5" />
             </div>
